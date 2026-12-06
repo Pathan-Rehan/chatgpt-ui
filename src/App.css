@@ -365,7 +365,9 @@ button {
 }
 
 /* RESPONSIVE */
-
+.sidebar-backdrop {
+  display: none;
+}
 /* Large screens */
 @media (min-width: 1200px) {
   .sidebar {

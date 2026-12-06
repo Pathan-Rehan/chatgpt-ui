@@ -170,6 +170,15 @@ function App() {
       {/* MAIN CONTENT */}
       <main className="main-content">
 
+{sidebarOpen && (
+  <button
+    className="sidebar-backdrop"
+    aria-label="Close sidebar"
+    onClick={() => setSidebarOpen(false)}
+  />
+)}
+
+
         {/* TOP HEADER */}
         <header className="top-header">
 
